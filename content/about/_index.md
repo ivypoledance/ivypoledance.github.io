@@ -43,13 +43,17 @@ Aerial (Spiral, Hoop, Trapeze, Straps, Harness) & Creative Coaching: Amy Ell, Ch
 
 ### Performances
 
-- Cirque Rouge / Oh Lala Shows seit 2026 (Mirage, Wien)
+- Hotel Klosterbräu Silvesterfeier 2026 (Hotel Klosterbräu, Seefeld - Aerial Spiral)
+- Cirque Rouge Halloween Ball 2026 (Palais Auersperg, Wien - Pole, Tanz)
 - Emma Insley Cabaret (Irish Aerial Dance Fest) 2026 (An Grianán Theatre, Letterkenny – Flying Pole)
+- Cirque Rouge Sommernachtsball 2026 (Palais Auersperg, Wien - Pole, Tanz)
+- Cirque Rouge Maskenball 2026 (Palais Auersperg, Wien - Pole, Tanz)
 - Burlesque Atelier 2026 (Atelier Theater, Wien – Pole, Hoop, Flying Pole)
 - Cirque Rouge / Burlesque Spectacular Shows 2025-2026 (Mirage, Wien – Tanz)
 - Acroyoga Vienna Festival 2025 (TRAP, Wien – Aerial Spiral)
 - Acro Vision – Aerial Art Pro (17+) Winner 2025 (Online Competition – Aerial Spiral)
 - Pole Soirée 2025 (Atelier Theater, Wien – Pole)
+- Marco Simonis 2024 (Marco Simonis, Wien - Lyra-Pole)
 - Pole Theatre Hungary Finalist 2018 (Trafó, Budapest – Pole)
 - Poledance Playhouse 2017 (Theater Akzent, Wien – Pole)
 - Poledance Playhouse 2016 (SimmCity, Wien – Pole)
