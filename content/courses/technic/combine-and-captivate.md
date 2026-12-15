@@ -1,7 +1,7 @@
 +++
 title = "Combine & Captivate"
 template = "courses/bookingpage.html"
-weight = 1206
+weight = 1204
 sort_by = "weight"
 +++
 
