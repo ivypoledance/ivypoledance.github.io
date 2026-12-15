@@ -1,7 +1,7 @@
 +++
 title = "Tricktastic! (zweiwöchig)"
 template = "courses/bookingpage.html"
-weight = 1201
+weight = 1203
 sort_by = "weight"
 +++
 
