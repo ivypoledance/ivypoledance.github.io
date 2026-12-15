@@ -6,6 +6,8 @@ sort_by = "weight"
 +++
 
 Fliptastic!
+In diesem zweiwöchigen Kurs lernst du Flips an die Pole, von der Pole und mit der Pole sowie Dropbewegungen. Das Kursformat ist auch mehrmals besuchbar. Let's flip it!
+Voraussetzung:  Bitte gib bei deiner Anmeldung an, welche Voraussetzung (Aerial Invert und/oder Ayesha) du erfüllst; die Inhalte werden entsprechend ausgewählt.
 
 Polestrap
 Lerne die fabelhaften Welten von Polestrap (Achtung, Spinning Pole!) kennen!
