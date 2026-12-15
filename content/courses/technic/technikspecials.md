@@ -21,6 +21,9 @@ Superman 2.0
 Levitations
 
 Powerspins & Dynamics
+Voraussetzung: aerial Invert
+In diesem Technikspecial erlernst du spannende, explosive Powerspins und dynamische Kombos. Wegen der Vielfalt an erlernbaren Spins ist dieser Kurs ebenfalls mehrfach besuchbar!
+
 
 ### Achtung
 
