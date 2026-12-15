@@ -1,5 +1,5 @@
 +++
-title = "Combine & Captivate"
+title = "Combine & Captivate (2-wöchig)"
 template = "courses/bookingpage.html"
 weight = 1204
 sort_by = "weight"
