@@ -1,7 +1,7 @@
 course,label,amount,column
-technikspecial,Zweiwöchiger Kurs (2x 1h15),54,
-technikspecial,Einzeltermin/Drop-in bei zweiwöchigem Kurs (1h15),29,
-technikspecial,"Technik-Special (1,5h)",39,
+technikspecials,Zweiwöchiger Kurs (2x 1h15),54,
+technikspecials,Einzeltermin/Drop-in bei zweiwöchigem Kurs (1h15),29,
+technikspecials,"Technik-Special (1,5h)",39,
 choreo-perfection,Einzeltermin/Drop-in,25,
 combine-and-captivate,Einzeltermin/Drop-in,25,
 polekurse,Einzeltermin/Drop-in,25,
