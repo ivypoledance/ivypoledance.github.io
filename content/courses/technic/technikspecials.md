@@ -23,6 +23,9 @@ In Ayesha 2.0 erwartet dich eine ganze Reihe dieser Transitions, individuell an 
 Voraussetzung: stabile Ayesha (mindestens eine Grip-Variante)
 
 Superman 2.0
+Der Superman ist zweifelsfrei eine Ikone unter den Polemoves – und es gibt eine Vielzahl an spannenden, kreativen Ein- und Ausgängen für ihn!
+In diesem zweiwöchigen Kurs erwartet euch eine ganze Reihe dieser Transitions, individuell an euch einzeln und als Gruppe angepasst und aus einer ellenlangen Liste an Möglichkeiten ausgewählt – mehrfach besuchbar!
+Voraussetzung: Superman (mindestens ein Eingang)
 
 Levitations
 Schwerkraft? Nein, danke! In diesem Technikspecial erlernst du spannende Levitation-Posen an der Pole, mit denen du fast magisch zu schweben scheinst. Open Level!
