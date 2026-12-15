@@ -25,6 +25,7 @@ Voraussetzung: stabile Ayesha (mindestens eine Grip-Variante)
 Superman 2.0
 
 Levitations
+Schwerkraft? Nein, danke! In diesem Technikspecial erlernst du spannende Levitation-Posen an der Pole, mit denen du fast magisch zu schweben scheinst. Open Level!
 
 Powerspins & Dynamics
 In diesem Technikspecial erlernst du spannende, explosive Powerspins und dynamische Kombos. Wegen der Vielfalt an erlernbaren Spins ist dieser Kurs ebenfalls mehrfach besuchbar!
@@ -34,7 +35,7 @@ Voraussetzung: aerial Invert
 
 ### Achtung
 
-Diese Kurse sind **nicht** Open Level! Du findest die Voraussetzungen in der jeweiligen Beschreibung.
+Die meisten dieser Kurse sind **nicht** Open Level! Du findest die Voraussetzungen in der jeweiligen Beschreibung.
 
 
 
