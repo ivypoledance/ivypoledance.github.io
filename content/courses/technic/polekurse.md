@@ -1,5 +1,5 @@
 +++
-title = "•• NEU: Kurse (4-wöchig) ••"
+title = "•• Polekurse (4-wöchig) ••"
 template = "courses/bookingpage.html"
 weight = 1200
 sort_by = "weight"
