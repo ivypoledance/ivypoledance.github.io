@@ -1,15 +1,13 @@
 +++
-title = "☆ NEU: Aerial Spiral ☆"
+title = "☆ NEU: Flying Pole ☆"
 template = "courses/bookingpage.html"
 weight = 1200
 sort_by = "weight"
 +++
 
-Einzigartig in Wien!
+Hebe ab mit Flying Pole! 
 
-Lerne die fantastische Welt der Aerial Spiral kennen und lass dir den Kopf verdrehen!
-
-In Privatstunden (einzeln oder als Gruppe bis max. 3 Personen buchbar, bei größeren Gruppen bitte vorab Kontaktaufnahme!) erlernst du spezifische Technikaspekte der Spiral, bekommst flowy Kombinationen, die für dich und dein Level passen und kannst mit Improvisationselementen spielen und damit diesen wundervollen Apparat ganz „deins“ machen.
+In Privatstunden (einzeln oder als Gruppe bis max. 3 Personen buchbar, bei größeren Gruppen bitte vorab Kontaktaufnahme!) erlernst du spezifische Technikaspekte der Flying Pole, Moves und flowy Kombinationen.
 
 Solltest du Trainingspartner*innen für eine geteilte Privatstunde suchen, lass es mich wissen – oft finden sich hier rasch Gleichgesinnte. 😊
 
