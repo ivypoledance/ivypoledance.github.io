@@ -12,6 +12,8 @@ Lerne die fabelhaften Welten von Polestrap (Achtung, Spinning Pole!) kennen!
 Voraussetzung: Invert
 
 Polehooping (Hulahoop Pole Fusion)
+In diesem österreichweit einmaligen Workshop lernst du Poledance mit Hoopdance auf spannende Weise zu kombinieren. Open Level, keine Hula-Hoop-Vorkenntnisse vorausgesetzt!
+Vorraussetzung: Invert
 
 Ayesha 2.0
 Einer der großen Stars unter den Pole Moves: Die Ayesha! Es gibt mehr als nur eine „Handvoll“ Grip-Varianten für sie – und eine Unmenge an spannenden, kreativen Ein- und Ausgängen!
