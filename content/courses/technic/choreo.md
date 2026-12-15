@@ -1,7 +1,7 @@
 +++
 title = "Pole Choreography"
 template = "courses/bookingpage.html"
-weight = 1302
+weight = 1201
 sort_by = "weight"
 +++
 
