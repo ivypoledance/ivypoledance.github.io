@@ -1,7 +1,7 @@
 +++
 title = "Technik Specials"
 template = "courses/bookingpage.html"
-weight = 1204
+weight = 1205
 sort_by = "weight"
 +++
 
