@@ -8,21 +8,24 @@ sort_by = "weight"
 Fliptastic!
 
 Polestrap
+Lerne die fabelhaften Welten von Polestrap (Achtung, Spinning Pole!) kennen!
+Voraussetzung: Invert
 
 Polehooping (Hulahoop Pole Fusion)
 
 Ayesha 2.0
-Voraussetzung: stabile Ayesha (mindestens eine Grip-Variante)
 Einer der großen Stars unter den Pole Moves: Die Ayesha! Es gibt mehr als nur eine „Handvoll“ Grip-Varianten für sie – und eine Unmenge an spannenden, kreativen Ein- und Ausgängen!
 In Ayesha 2.0 erwartet dich eine ganze Reihe dieser Transitions, individuell an dich und die Gruppe angepasst und aus einer ellenlangen Liste an Möglichkeiten ausgewählt – mehrfach besuchbar!
+Voraussetzung: stabile Ayesha (mindestens eine Grip-Variante)
 
 Superman 2.0
 
 Levitations
 
 Powerspins & Dynamics
-Voraussetzung: aerial Invert
 In diesem Technikspecial erlernst du spannende, explosive Powerspins und dynamische Kombos. Wegen der Vielfalt an erlernbaren Spins ist dieser Kurs ebenfalls mehrfach besuchbar!
+Voraussetzung: aerial Invert
+
 
 
 ### Achtung
