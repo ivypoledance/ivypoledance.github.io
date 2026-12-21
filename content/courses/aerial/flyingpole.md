@@ -9,6 +9,8 @@ Hebe ab mit Flying Pole!
 
 In Privatstunden (einzeln oder als Gruppe bis max. 3 Personen buchbar, bei größeren Gruppen bitte vorab Kontaktaufnahme!) erlernst du spezifische Technikaspekte der Flying Pole, Moves und flowy Kombinationen.
 
+Zum Privatstundenpreis kommen aufgrund von Anreise/Aufbau pro Termin (ungeachtet der Länge/ der Personenanzahl) einmalig €10 dazu.
+
 Solltest du Trainingspartner*innen für eine geteilte Privatstunde suchen, lass es mich wissen – oft finden sich hier rasch Gleichgesinnte. 😊
 
 ### Achtung
